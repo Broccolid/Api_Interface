@@ -1,0 +1,6 @@
+@ServerRunner_HostAddress = http://localhost:5169
+
+GET {{ServerRunner_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
